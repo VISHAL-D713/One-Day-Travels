@@ -1,0 +1,1327 @@
+*{
+    padding: 0;
+    margin: 0;
+box-sizing: border-box;
+
+}
+
+main{
+    min-height: 300vh;
+    width: 100%;
+    color: white;
+     
+}
+.open{
+    
+    width: 100%;
+    background-color: rgb(254, 255, 255);
+   
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px ;
+   
+}
+#logo{
+ 
+    top: 10px;
+  
+    width: 200px;
+    height: 100%;
+    padding: 10px;
+}
+h2{
+    top: 15px;
+    color: black;
+    padding: 10px;
+    
+   
+    font-weight: 400;
+    font-display: block;
+    font-size: 25px;
+
+}
+.container,
+.container.another,
+.container.one {
+    
+    position: sticky;
+    top: 8vh;
+    margin-top: 40px;
+    width: 100%;
+    height: 90vh;
+    background-color: #b9dcd6;
+    border-radius: 25px;
+    border: 2px solid rgb(6, 5, 5);
+}
+.container h2{
+    color: rgb(0, 2, 4);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 3vw;
+    margin-top: 20px;
+    padding-left: 30px;
+}
+.card{
+    /* border:2px solid blanchedalmond; */
+margin-left: 25px;
+    width: 40%;
+    min-height: 60vh;
+    background-image: url("https://thumbs.dreamstime.com/b/front-view-ancient-temple-constructed-using-black-granite-stone-picture-171886058.jpg");
+    background-repeat: no-repeat;
+    background-position: top left;
+  background-size: cover;
+  border-radius: 17px;
+  margin-top: 7px;
+    
+}
+.layout {
+    display: flex;
+    gap: 30px;
+    padding: 20px 30px;
+    align-items: flex-start;
+}
+.content {
+    flex: 1;
+    color: #000;
+    padding: 50px;
+}
+
+
+
+.content p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+p{
+    color: rgb(0, 0, 0);
+    font-size: 1.4vw;
+    font-family: Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h3{
+    margin-top: 27px;
+    font-size: 1.8vw;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+}
+ul li {
+    margin-top: 11px;
+     font-size: 1.2vw;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    line-height: 1.4;
+}
+.buttton-grp{
+    display: flex;
+    gap: 100px;
+    
+}
+/* button{
+    width: 10vw;
+    height: 35px;
+    background-color: orangered;
+    color: antiquewhite;
+    border-radius: 5px ;
+} */
+button{
+    padding: 1.4rem 1.2rem;
+    background-color: orangered;
+    color: antiquewhite;
+    border-radius: 5px ;
+}
+button h4{
+    font-size: 1.2vw;
+    color: antiquewhite;
+}
+#new{
+    margin-left: 1.5vw;
+}
+button:hover{
+    transform: scaleX(1.1);
+    /* transform: scaleY(3); */
+    transition: all 0.5s ease-in;
+    cursor: pointer;
+    border: 2px solid greenyellow;
+    background-color: red;
+    color: wheat;
+}
+ .container.another{
+    background-color: goldenrod;
+}
+.card-akkalkot{
+    margin-left: 25px;
+    width: 40%;
+    min-height: 60vh;
+    background-image: url("https://i.pinimg.com/736x/46/ba/23/46ba23b46e792a1b1fc40d9df2b814c8.jpg");
+    background-repeat: no-repeat;
+    background-position: top center;
+  background-size: cover;
+  border-radius: 17px;
+  margin-top: 7px;
+}
+.gangapur{
+     margin-left: 25px;
+    width: 40%;
+    min-height: 60vh;
+    background-image: url("https://www.shutterstock.com/shutterstock/photos/2197851649/display_1500/stock-photo--september-pune-maharashtra-india-the-shri-datta-mandir-is-the-first-temple-of-lord-2197851649.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+  background-size: cover;
+  border-radius: 17px;
+  margin-top: 7px;
+}
+.container.one{
+    background-color:  rgb(90 149 4 / 61%);
+}
+.options{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   gap: 20vw;
+    font-size: 1vw;
+    overflow: hidden;
+  
+}
+
+.option{
+
+    margin-top: 20px;
+    width: 85vw;
+    border: 2px dotted rgb(2, 2, 2);
+    font-size: 1vw;
+}
+.options .option h2{
+color: rgba(241, 231, 231, 0.968);
+font-size: 9vw;
+text-align: center;
+font-family: "Bebas Neue",'sans-serif';
+white-space: nowrap;
+transform: translateX("-100%");
+}
+.new{
+margin-top: -40px;
+    min-height: 180vh;
+    background-color: rgb(255, 249, 249);
+    color: rgb(11, 0, 0);
+    text-align: center;
+    background-image: url("https://i.pinimg.com/736x/35/38/9b/35389b36d8a6d11f7f564aa77738322f.jpg");
+   background-repeat: no-repeat;
+    background-size:cover;
+}
+.options {
+    overflow-x: auto;   /* instead of hidden */
+    overflow-y: hidden;
+    justify-content: flex-start; /* important */
+}
+
+.option {
+    min-width: 85vw;    /* instead of width */
+    flex-shrink: 0;     /* critical */
+}
+.options {
+  scrollbar-width: none;      /* Firefox */
+  -ms-overflow-style: none;   /* IE / Edge (old) */
+}
+
+.options::-webkit-scrollbar {
+  display: none;              /* Chrome, Safari */
+}
+
+.new h3{
+    margin-top: 35px;
+    font-size: 3vw;
+    font-family: "Bebas Neue";
+    white-space: nowrap;
+}
+.card-wrapper{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap; /* optional */
+  margin-top: 15rem;
+}
+
+.trek-cards{
+    background-color: #f7f7f7;
+    height: 65vh;
+    width: 25vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 80px;
+    flex-wrap: wrap;
+
+
+   
+}
+.fort-image{
+    height:30vh ;
+    flex-shrink: 0;
+}
+.fort-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.fort-content{
+    flex: 1;
+    overflow-y: auto;
+}
+.fort-content p{
+    font-size: 1.1vw;
+    color: rgb(0, 0, 0);
+      font-family: 'Trebuchet MS', sans-serif;
+}
+.fort-content h2{
+    font-weight: 600;
+    font-family: "Bebas Neue";
+    font-size: 1.3vw;
+    text-align: center;
+}
+.dates, .source
+{
+    text-align: left;
+    font-family: "Poppins";
+    font-size: 0.9vw;
+    margin: 1rem;
+}
+#price{
+    text-align: left;
+}
+.pic{
+    margin-bottom: 1rem;
+    z-index: -1;
+    font-size: 6vw;
+}
+.card-book-now{
+    padding: 1.1rem 1.5rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+.card-book-now:hover{
+    background-color: greenyellow;
+    color: #000;
+    font-size: 1.6rem;
+    transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.state-banner{
+    min-height: 20vh;
+    background-color: #fff;
+    white-space: nowrap;
+    overflow-x:auto ;
+}
+.state-banner::-webkit-scrollbar{
+    display: none;
+}
+.holder{
+    margin-top: 150px;
+    white-space: nowrap;
+    display: inline-block;
+    animation-name: move;
+   animation-duration: 20s;
+   animation-timing-function: linear;
+   animation-iteration-count: infinite;
+}
+#circle{
+    background-color: orangered;
+ height: 60px;
+ width: 60px;
+ border: 2px solid black;
+ display: inline-block;
+    border-radius: 50%;
+    margin: 1vw 3vw;
+    
+}
+.state-banner h2{
+    font-family: "Poppins","sans-serif";
+    font-size: 6vw;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    
+  
+}
+@keyframes move {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+.gallery{
+ min-height: 180vh;
+ background-color: #fff;
+ background-image: url("https://wpassets.adda247.com/wp-content/uploads/multisite/sites/5/2023/06/16111711/12b3f51d60f63bb566d5b2a5e9526f64-819x1024.jpg");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center center;
+ border-radius: 15px;
+ margin-top: 15rem;
+
+
+}
+.not-visible{
+    filter: blur(100px);
+    opacity: 0;
+    transform: scale(1.6);
+    transition: all cubic-bezier(0.075, 0.82, 0.165, 1) 0.8s;
+}
+
+.visible{
+    filter: blur(0px);
+    opacity: 1;
+    transform: scale(1);
+    transition: all ease-in-out 2s ;
+}
+.main-heading h2{
+    text-align: center;
+    font-family: "Bebas Neue";
+ font-size: 6vw;
+}
+
+.not-centered{
+    display: flex;
+    justify-content: center;
+}
+.state{
+    display: flex;
+}
+
+
+.not-jadoo {
+  filter: blur(100px);
+  opacity: 0;
+  transform: translateX(-80px) skewX(10deg);
+  transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease-out;
+}
+.jadoo {
+  filter: blur(0px);
+    opacity: 1;
+  transform: translateX(0) skewX(0deg);
+}
+
+#ram{
+    background-position: top center;
+}
+
+#trimbak{
+    backdrop-filter: blur(15px);
+    background: #FFFFFF25;
+}
+.trip{
+      backdrop-filter: blur(15px);
+    background: #FFFFFF25;
+    height: auto !important;
+    overflow: hidden;
+    
+}
+.blur{
+    color: #f0eeee;
+    font-weight:lighter;
+    letter-spacing: 0.6rem;
+}
+
+.trip h2{
+     font-weight:200;
+}
+.trip-price{
+    color: #f0eeee;
+}
+.trip::-webkit-scrollbar {
+  width: 4px; /* TINY scrollbar */
+}
+
+.trip::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.trip::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+}
+
+.trip::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+
+ .trip {
+    overflow: hidden;
+  scrollbar-width: none;      
+  -ms-overflow-style: none;   
+}
+
+.trip::-webkit-scrollbar {
+  display: none;              
+}  
+.trip .fort-content {
+    overflow: hidden !important;
+}
+.footer{
+    min-height:150vh;
+    width: 100%;
+    background-image: url('https://images.unsplash.com/photo-1615482869901-741464444488?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFoYWRldnxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    transform: scaleZ(-400);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+.services{
+    display: grid;
+    grid-template-columns: repeat(4, auto); /* 4 per row */
+    grid-template-rows: repeat(3, auto);    /* exactly 3 rows */
+
+    justify-content: center;  /* center the whole grid */
+    align-items: center;      /* vertical alignment */
+
+    gap: 3rem 5rem;           /* row-gap / column-gap */
+
+    width: 100%;
+    padding: 4rem 0;
+   width: 100%;
+    padding: 4rem 0;
+  border: #fff;
+}
+.foot-head{
+    font-family: "Poppins",Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5rem;
+
+}
+
+.treks{
+   text-align: center;
+    font-size: 3vw;
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+    white-space: nowrap;
+}
+
+ .footer {
+      min-height: 100vh;
+      width: 100%;
+      background-image: url("https://images.unsplash.com/photo-1615482869901-741464444488?fm=jpg&q=60&w=3000");
+      background-size: cover;
+      background-position: center;
+      padding: 6rem 2rem;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* FOOTER HEADING */
+    .footer-title {
+      font-size: 5vw;
+      color: white;
+      margin-bottom: 4rem;
+      text-align: center;
+    }
+
+   .footer {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("https://images.unsplash.com/photo-1615482869901-741464444488?fm=jpg&q=60&w=3000");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5rem 2rem;
+}
+
+/* FOOTER HEADING */
+.footer-title {
+  color: rgb(1, 0, 0);
+  font-size: 4rem;
+  margin-bottom: 4rem;
+  letter-spacing: 0.6rem;
+  font-style: italic;
+}
+.footer-title:hover{
+    color: wheat;
+    background-color: #c11927f2;
+    transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+    border-radius: 15px;
+}
+
+/* FLEX SEQUENCE */
+.sequence {
+  display: flex;
+  flex-wrap: wrap;
+
+  /* THIS IS THE KEY */
+  max-width: 1200px;
+  width: 100%;
+
+  justify-content: center;
+  row-gap: 3rem;
+  column-gap: 10rem;
+}
+
+/* EACH ITEM */
+.sequence div {
+  flex: 0 0 22%; /* 4 per row — GUARANTEED */
+  text-align: center;
+
+  color: white;
+  font-size: 2.6rem;
+  white-space: nowrap;
+  font-weight: 500;
+  font-style: bold;
+}
+.sequence div:hover{
+    color: #1b6edaf2;
+    text-decoration: underline;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+.icons {
+  position: fixed;          /* stays in corner */
+  bottom: 16px;
+  right: 16px;
+
+  display: flex;
+  gap: 10px;
+
+  z-index: 1000;
+}
+
+.icons img {
+  width: 50px;              /* small & neat */
+  height: 50px;
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.icons img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+  transition: 0.2s ease;
+}
+
+
+
+
+
+
+
+
+/* Media Queries Below */
+
+
+
+
+
+/* ===============================
+   MOBILE RESPONSIVE MEDIA QUERIES
+   =============================== */
+
+/* Tablet devices (768px to 1024px) */
+@media screen and (max-width: 1024px) {
+  /* Global adjustments */
+  main {
+    min-height: auto;
+  }
+  
+  .container,
+  .container.another,
+  .container.one {
+    position: relative;
+    top: 0;
+    height: auto;
+    margin: 20px auto;
+    width: 95%;
+  }
+  
+  .container h2 {
+    font-size: 2.8vw;
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .layout {
+    flex-direction: column;
+    padding: 15px;
+  }
+  
+  .card,
+  .card-akkalkot,
+  .gangapur {
+    width: 100%;
+    min-height: 40vh;
+    margin: 0 auto;
+  }
+  
+  .content {
+    padding: 20px;
+  }
+  
+  .content p {
+    font-size: 1.8vw;
+  }
+  
+  h3 {
+    font-size: 2.2vw;
+  }
+  
+  ul li {
+    font-size: 1.8vw;
+  }
+  
+  .button-grp {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  button {
+    padding: 1.2rem 1rem;
+  }
+  
+  button h4 {
+    font-size: 1.6vw;
+  }
+  
+  /* Trek cards adjustments */
+  .trek-cards {
+    width: 45vw;
+    height: auto;
+    margin: 40px 20px;
+  }
+  
+  .fort-content h2 {
+    font-size: 2vw;
+  }
+  
+  .fort-content p {
+    font-size: 1.6vw;
+  }
+  
+  .dates, .source {
+    font-size: 1.4vw;
+  }
+  
+  /* State banner animation replacement */
+  .state-banner {
+    overflow-x: auto;
+    animation: none;
+  }
+  
+  .holder {
+    animation: none;
+    display: flex;
+    overflow-x: auto;
+    padding: 20px;
+  }
+  
+  #circle {
+    flex-shrink: 0;
+  }
+  
+  .state-banner h2 {
+    font-size: 4.5vw;
+    flex-shrink: 0;
+  }
+  
+  /* Gallery adjustments */
+  .gallery {
+    margin-top: 5rem;
+    min-height: auto;
+  }
+  
+  .main-heading h2 {
+    font-size: 5vw;
+  }
+  
+  .pic {
+    font-size: 4.5vw;
+    white-space: normal;
+    padding: 0 20px;
+  }
+  
+  /* Footer adjustments */
+  .footer-title {
+    font-size: 3.5rem;
+  }
+  
+  .sequence div {
+    flex: 0 0 30%;
+    font-size: 2rem;
+  }
+  
+  /* Options section */
+  .options {
+    height: 60vh;
+    gap: 10vw;
+  }
+  
+  .options .option h2 {
+    font-size: 7vw;
+  }
+}
+
+/* Mobile devices (481px to 767px) */
+@media screen and (max-width: 767px) {
+  /* Navigation */
+  nav {
+    flex-direction: column;
+    padding: 10px 20px;
+    text-align: center;
+  }
+  
+  #logo {
+    width: 150px;
+  }
+  
+  nav h2 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+  }
+  
+  /* Main containers */
+  .container h2 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+  
+  .card,
+  .card-akkalkot,
+  .gangapur {
+    min-height: 30vh;
+    margin: 15px 0;
+  }
+  
+  .content p {
+    font-size: 1rem;
+    text-align: justify;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+  ul li {
+    font-size: 0.9rem;
+  }
+  
+  /* Buttons */
+  .button-grp {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  button {
+    width: 80%;
+    padding: 1rem;
+    margin: 5px 0;
+  }
+  
+  button h4 {
+    font-size: 1rem;
+  }
+  
+  #new {
+    margin-left: 0;
+  }
+  
+  /* Options section - simplified for mobile */
+  .options {
+    height: 50vh;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .option {
+    min-width: 90vw;
+    margin: 0 auto;
+  }
+  
+  .options .option h2 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  
+  /* New section with trek cards */
+  .new {
+    margin-top: 0;
+    min-height: auto;
+    padding: 20px 0;
+  }
+  
+  .pic {
+    font-size: 1.8rem;
+    padding: 0 15px;
+    line-height: 1.4;
+  }
+  
+  .card-wrapper {
+    margin-top: 3rem;
+    gap: 1rem;
+  }
+  
+  .trek-cards {
+    width: 90vw;
+    margin: 20px auto;
+    height: auto;
+  }
+  
+  .fort-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .fort-content p {
+    font-size: 0.9rem;
+    padding: 0 15px;
+  }
+  
+  .dates, .source {
+    font-size: 0.9rem;
+    margin: 0.5rem 15px;
+  }
+  
+  .price {
+    font-size: 1.2rem;
+    margin: 15px;
+  }
+  
+  .card-book-now {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    margin: 15px;
+  }
+  
+  /* State banner - simplified scrolling */
+  .state-banner {
+    min-height: 15vh;
+    padding: 10px 0;
+  }
+  
+  .state-banner h2 {
+    font-size: 1.5rem;
+    margin: 0 15px;
+  }
+  
+  #circle {
+    height: 30px;
+    width: 30px;
+    margin: 0 15px;
+  }
+  
+  /* Remove continuous animation for mobile */
+  .holder {
+    animation: none;
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+  }
+  
+  /* Gallery section */
+  .gallery {
+    min-height: auto;
+    padding: 40px 0;
+  }
+  
+  .main-heading h2 {
+    font-size: 2.5rem;
+  }
+  
+  .trip .fort-content {
+    padding: 15px;
+  }
+  
+  .trip h2.heading {
+    font-size: 1.4rem;
+    letter-spacing: 0.2rem;
+  }
+  
+  .trip p {
+    font-size: 0.9rem;
+  }
+  
+  .trip-price {
+    font-size: 1.2rem;
+  }
+  
+  /* Footer */
+  .footer {
+    min-height: auto;
+    padding: 40px 20px;
+  }
+  
+  .footer-title {
+    font-size: 2.5rem;
+    letter-spacing: 0.3rem;
+    margin-bottom: 2rem;
+  }
+  
+  .sequence {
+    gap: 2rem;
+  }
+  
+  .sequence div {
+    flex: 0 0 45%;
+    font-size: 1.2rem;
+  }
+  
+  /* Social icons */
+  .icons {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    margin-top: 30px;
+  }
+  
+  .icons img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  /* Performance optimizations */
+  .bg-video {
+    display: none; /* Hide background videos on mobile for performance */
+  }
+  
+  /* Simplify animations for mobile */
+  button:hover {
+    transform: none; /* Remove hover effects on touch devices */
+  }
+  
+  .option {
+    animation: none; /* Remove complex animations */
+  }
+}
+
+/* Small mobile devices (up to 480px) */
+@media screen and (max-width: 480px) {
+  /* Further simplifications for very small screens */
+  .container h2 {
+    font-size: 1.5rem;
+    padding: 10px;
+  }
+  
+  .card,
+  .card-akkalkot,
+  .gangapur {
+    min-height: 25vh;
+  }
+  
+  .content {
+    padding: 15px;
+  }
+  
+  .content p {
+    font-size: 0.9rem;
+  }
+  
+  h3 {
+    font-size: 1.3rem;
+  }
+  
+  ul li {
+    font-size: 0.8rem;
+  }
+  
+  /* Options section */
+  .options .option h2 {
+    font-size: 2rem;
+  }
+  
+  /* Trek cards */
+  .trek-cards {
+    width: 95vw;
+  }
+  
+  .fort-content h2 {
+    font-size: 1.3rem;
+  }
+  
+  /* State banner */
+  .state-banner h2 {
+    font-size: 1.2rem;
+    margin: 0 10px;
+  }
+  
+  #circle {
+    height: 25px;
+    width: 25px;
+    margin: 0 10px;
+  }
+  
+  /* Footer */
+  .footer-title {
+    font-size: 2rem;
+  }
+  
+  .sequence div {
+    flex: 0 0 100%;
+    font-size: 1rem;
+  }
+  
+  /* Hide complex animations completely on very small devices */
+  .holder {
+    animation: none !important;
+    transform: none !important;
+  }
+  
+  /* Replace parallax with static background for performance */
+  .footer {
+    background-attachment: scroll !important;
+  }
+  
+  /* Optimize text rendering */
+  * {
+    text-rendering: optimizeSpeed;
+  }
+}
+
+/* Landscape mode optimizations */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+  .container,
+  .container.another,
+  .container.one {
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  .card,
+  .card-akkalkot,
+  .gangapur {
+    min-height: 50vh;
+  }
+  
+  .options {
+    height: 100vh;
+  }
+  
+  .new {
+    min-height: auto;
+  }
+}
+
+/* High-resolution displays */
+@media screen and (min-resolution: 192dpi) {
+  /* Optimize images and backgrounds */
+  .fort-image img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .holder {
+    animation: none !important;
+  }
+  
+  button:hover {
+    transform: none !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .new {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+  }
+  
+  .trek-cards {
+    background-color: #2d2d2d;
+    color: #f0f0f0;
+  }
+  
+  .fort-content p {
+    color: #e0e0e0;
+  }
+  
+  .trip {
+    background: rgba(45, 45, 45, 0.85);
+  }
+}
+
+/* Print styles */
+@media print {
+  .options,
+  .icons,
+  button {
+    display: none !important;
+  }
+  
+  .container,
+  .container.another,
+  .container.one {
+    border: none;
+    background: white !important;
+    color: black !important;
+    position: static;
+    page-break-inside: avoid;
+  }
+  
+  .content p,
+  ul li {
+    color: black !important;
+  }
+}
+
+
+/* Restore the glassy card backgrounds */
+.trek-cards {
+    background-color: #f7f7f7; /* Original light gray background */
+    backdrop-filter: none; /* Remove glass effect from main trek cards */
+}
+
+.trip {
+    backdrop-filter: blur(15px);
+    background: #FFFFFF25; /* Restore glass effect for trip cards */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Add subtle border for glass effect */
+}
+
+/* Restore the dark/black backgrounds for gallery */
+.gallery {
+    /* Keep black background */
+    background-image: url("https://wpassets.adda247.com/wp-content/uploads/multisite/sites/5/2023/06/16111711/12b3f51d60f63bb566d5b2a5e9526f64-819x1024.jpg");
+    
+}
+
+/* Fix the white text in trip cards */
+.trip h2.heading {
+    color: #f0eeee !important; /* Ensure white text */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Add shadow for readability */
+}
+
+.trip p {
+    color: rgba(240, 238, 238, 0.9) !important; /* Slightly transparent white */
+}
+
+.trip-price {
+    color: #f0eeee !important;
+}
+
+/* Media query adjustments to preserve these colors */
+
+/* Tablet adjustments */
+@media screen and (max-width: 1024px) {
+    .trek-cards {
+        background-color: #f7f7f7; /* Maintain light gray */
+    }
+    
+    .trip {
+        background: rgba(255, 255, 255, 0.15); /* Lighter glass effect for mobile */
+        backdrop-filter: blur(10px); /* Slightly reduced blur for performance */
+    }
+    
+    .gallery {
+            background-image: url('https://wpassets.adda247.com/wp-content/uploads/multisite/sites/5/2023/06/16111711/12b3f51d60f63bb566d5b2a5e9526f64-819x1024.jpg'); /* Slightly lighter for better contrast on mobile */
+    }
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 767px) {
+    .trek-cards {
+        background-color: #f7f7f7;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Add shadow for depth */
+    }
+    
+    .trip {
+        background: rgba(0, 0, 0, 0.7); /* Darker background for better readability */
+        backdrop-filter: blur(5px); /* Minimal blur for performance */
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .gallery {
+            background-image: url('https://wpassets.adda247.com/wp-content/uploads/multisite/sites/5/2023/06/16111711/12b3f51d60f63bb566d5b2a5e9526f64-819x1024.jpg');
+       
+        background-size: cover;
+        background-position: center;
+    }
+    
+    /* Improve text readability on mobile */
+    .trip h2.heading {
+        font-size: 1.4rem;
+        color: #fff !important;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    
+    .trip p {
+        color: rgba(255, 255, 255, 0.9) !important;
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .trip-price {
+        color: #fff !important;
+        font-weight: bold;
+    }
+}
+
+/* Small mobile adjustments */
+@media screen and (max-width: 480px) {
+    .trip {
+        background: rgba(0, 0, 0, 0.8); /* Even darker for very small screens */
+        backdrop-filter: none; /* Remove blur for maximum performance */
+    }
+    
+    /* Restore original button styling */
+    .card-book-now {
+        background-color: orangered;
+        color: antiquewhite;
+    }
+    
+    .card-book-now:hover {
+        background-color: red;
+        color: wheat;
+    }
+    
+    .state {
+        background-color: orangered !important;
+        color: antiquewhite !important;
+    }
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+    .trek-cards {
+        background-color: #ede7e7; /* Dark mode version */
+        color: #0c0505;
+    }
+    
+    .trip {
+        background: none /* Dark glass effect */
+    }
+    
+    .fort-content p {
+        color: #000000 !important;
+    }
+    
+    .gallery {
+        background-image: url('https://wpassets.adda247.com/wp-content/uploads/multisite/sites/5/2023/06/16111711/12b3f51d60f63bb566d5b2a5e9526f64-819x1024.jpg');
+    }
+}
+
+
